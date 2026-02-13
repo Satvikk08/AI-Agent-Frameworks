@@ -2458,6 +2458,30 @@ Smol is your own junior developer. [Deployed in few seconds via e2b](https://app
 
 </details>
 
+## [SuperLocalMemory V2](https://github.com/varun369/SuperLocalMemoryV2)
+Universal, local-first persistent memory system for AI agents — works with 17+ tools
+
+<details>
+
+### Category
+General purpose, Build your own, Memory, Tools
+
+### Description
+- Universal local-first memory system for AI agents with 10-layer architecture
+- Single SQLite database shared across 17+ AI tools (Claude, Cursor, Windsurf, VS Code, Continue.dev, Aider, Zed)
+- Knowledge graph with Leiden clustering, pattern learning with Bayesian confidence scoring
+- Dual protocol support: MCP (agent-to-tool) and A2A (agent-to-agent)
+- Real-time event bus with SSE streaming, agent registry, and trust scoring
+- 100% local, zero cloud dependencies, zero telemetry, free forever (MIT license)
+
+### Links
+- [GitHub](https://github.com/varun369/SuperLocalMemoryV2)
+- [Website](https://varun369.github.io/SuperLocalMemoryV2/)
+- [Wiki](https://github.com/varun369/SuperLocalMemoryV2/wiki)
+- Author: [Varun Pratap Bhardwaj](https://github.com/varun369)
+
+</details>
+
 ## [Stackwise](https://github.com/stackwiseai/stackwise)
 VSCode extension that writes nodejs functions
 
