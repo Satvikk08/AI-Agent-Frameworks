@@ -711,6 +711,28 @@ Data analysis
 
 </details>
 
+## [Batty](https://github.com/battysh/batty)
+Supervised agent execution for software teams
+
+<details>
+
+### Category
+Coding, Multi-agent, Build your own
+
+### Description
+- Hierarchical agent command system for software development
+- Reads a kanban board, dispatches tasks to coding agents, supervises their work, gates on tests, and merges results
+- Kanban-driven task management with Markdown-based state
+- tmux-native supervision with PTY management
+- Works with Claude Code, Codex, Aider, and other coding agents
+- Parallel DAG scheduling for concurrent task execution
+- Built in Rust
+
+### Links
+- [GitHub](https://github.com/battysh/batty)
+
+</details>
+
 
 ## [BeeBot](https://github.com/AutoPackAI/beebot)
 Early-stage project for wide range of tasks
