@@ -2171,6 +2171,27 @@ Developer tools, Software security, Multi-agent, General purpose
 - [GitHub](https://github.com/codeintegrity-ai/mutahunter)
 </details>
 
+## [Network-AI](https://github.com/jovanSAPFIONEER/Network-AI)
+Multi-agent orchestration framework with race-condition-safe shared state
+
+<details>
+
+### Category
+Build your own, SDK for agents, Multi-agent
+
+### Description
+- Plug-and-play multi-agent orchestration for TypeScript/Node.js
+- Connects 12 AI frameworks (LangChain, AutoGen, CrewAI, OpenAI Assistants, LlamaIndex, MCP, and more) via adapters, with atomic shared state, FSM governance, per-agent budget enforcement, and cryptographic audit trails
+- Solves race conditions and split-brain writes in concurrent agent systems
+- Ships 20+ MCP tools: blackboard read/write, agent spawn/stop, FSM transitions, budget tracking, token management, and audit log query
+- `npx network-ai-server --port 3001`
+
+### Links
+- [GitHub](https://github.com/jovanSAPFIONEER/Network-AI)
+- [npm](https://www.npmjs.com/package/network-ai-server)
+
+</details>
+
 ## [NLSOM](https://github.com/mczhuge/NLSOM)
 Natural Language-Based Societies of Mind
 <details>
