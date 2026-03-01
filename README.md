@@ -2273,6 +2273,26 @@ Coding, general purpose
 </details>
 
 
+## [OpenPaw](https://github.com/daxaur/openpaw)
+CLI tool that turns Claude Code into a personal assistant with 38 skills
+
+<details>
+
+### Category
+Coding, personal assistant, productivity
+
+### Description
+- Open-source CLI tool (`npx pawmode`) that turns Claude Code into a personal assistant with 38 built-in skills
+- Skills include Telegram, Discord, Obsidian memory, daily briefings, MCP server setup, and more
+- No daemon, no cloud dependency -- runs entirely locally
+- MIT licensed
+
+### Links
+- [GitHub](https://github.com/daxaur/openpaw)
+
+</details>
+
+
 ## [Open Interpreter](https://openinterpreter.com/)
 Code interpreter that lets LLMs execute code
 
