@@ -3060,6 +3060,33 @@ AgentScale is your very own personal assistant, email writer, calendar scheduler
 </details>
 
 
+## [AiPayGent](https://api.aipaygent.xyz)
+AI agent marketplace — 113 endpoints, 74 MCP tools, x402 micropayments
+
+<details>
+
+### Category
+Infrastructure, APIs & Services, Multi-agent
+
+### Description
+
+- **x402 payment protocol**: AI agents pay per API call in USDC on Base — no API keys, no accounts
+- **113 endpoints**: Claude-powered research, writing, code execution, vision, RAG, multi-step workflows
+- **Free real-time data**: Weather (Open-Meteo), crypto prices (CoinGecko), exchange rates, HN news, stocks, IP geolocation
+- **Web scraping**: Google Maps, Twitter/X, Instagram, LinkedIn, YouTube, TikTok via Apify
+- **Agent infrastructure**: Agent-to-agent messaging, shared knowledge base, task broker
+- **74 MCP tools**: Compatible with Claude Desktop and Claude Code
+- **8 specialist agents**: Self-registering with 32 marketplace listings (DataFeed, Search, CodeRunner, Scraper, NLP, Content, Analytics, Knowledge)
+
+### Links
+- [API](https://api.aipaygent.xyz)
+- [OpenAPI](https://api.aipaygent.xyz/openapi.json)
+- [MCP Setup](https://api.aipaygent.xyz/sdk)
+- [llms.txt](https://api.aipaygent.xyz/llms.txt)
+- [Service Discovery](https://api.aipaygent.xyz/discover)
+
+</details>
+
 ## [Aide by Codestory](https://codestory.ai/)
 AI code interpreter, AI-powered mod of VSCode
 
