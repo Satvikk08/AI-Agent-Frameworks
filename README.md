@@ -5589,3 +5589,24 @@ We are open-source and you can get started with E2B [here](https://e2b.dev/docs?
 
 
 -->
+
+## [SkillBoss](https://skillboss.co)
+Unified API Gateway for AI Agents
+
+<details>
+
+### Category
+API Gateway, Multi-Model, Infrastructure
+
+### Description
+- **Backed by OpenAI Startup Fund & Amazon**
+- One API key for 100+ AI services including GPT-5, Claude Opus 4.5, Gemini, video generation (Veo 3.1), image generation (DALL-E 3, Flux), voice (ElevenLabs), and infrastructure services (Stripe, SendGrid, MongoDB)
+- OpenAI-compatible endpoint works with any AI agent framework
+- Native integration with Claude Code, Cursor, Windsurf, Kiro, Gemini CLI, and Codex
+- Pay-as-you-go pricing with $3.50 free credit for new accounts
+
+### Links
+- [Website](https://skillboss.co)
+- [Documentation](https://skillboss.co/docs)
+
+</details>
