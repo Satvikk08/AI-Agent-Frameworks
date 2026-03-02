@@ -301,6 +301,29 @@ Coding, GitHub
 
 </details>
 
+## [AiPayGent](https://aipaygent.xyz)
+Pay-per-use AI agent API — call Claude tools with USDC via x402
+<details>
+
+### Category
+General purpose, Build your own, Coding
+
+### Description
+- 37 Claude-powered AI endpoints callable without API keys or accounts
+- Agents pay USDC on Base using the x402 HTTP 402 payment protocol
+- Tools include: research, write, code, analyze, translate, summarize, social, SQL, regex, sentiment, pipeline chaining, and more
+- Available as a remote MCP server (mcp.aipaygent.xyz/mcp) or local stdio package (pip install aipaygent-mcp)
+- Free `/preview` endpoint to test without payment
+
+### Links
+- [API](https://api.aipaygent.xyz)
+- [OpenAPI spec](https://api.aipaygent.xyz/openapi.json)
+- [MCP endpoint](https://mcp.aipaygent.xyz/mcp)
+- [PyPI package](https://pypi.org/project/aipaygent-mcp/)
+- [SDK & Integration](https://api.aipaygent.xyz/sdk)
+
+</details>
+
 ## [AIlice](https://github.com/myshell-ai/AIlice)
 Create agents-calling tree to execute your tasks
 <details>
